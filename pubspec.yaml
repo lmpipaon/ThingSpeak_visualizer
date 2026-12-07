@@ -1,6 +1,6 @@
 name: thingspeak_visualizer
 description: A powerful and lightweight data visualizer for ThingSpeak channels.
-version: 1.2.1+3
+version: 1.2.1+20261207
 publish_to: 'none'
 
 environment:
@@ -30,7 +30,7 @@ flutter:
     - assets/lang/
 
 dev_dependencies:
-  flutter_lints: ^5.0.0
+  flutter_lints: ^6.0.0
   flutter_launcher_icons: ^0.14.4
   rename_app: ^1.6.5
 
